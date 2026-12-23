@@ -15,3 +15,7 @@ Demo / sample outputs shown for this project use synthetic or sample data for il
 
 ## Author
 Abdalmahmoud Adil Alnoor
+
+## Portfolio
+
+Project page: [Facial Emotion Recognition CNN by Abdalmahmoud Adil Alnoor Suliman](https://abdalmahmoud-adil.pages.dev/en/projects/facial-emotion-recognition-cnn/) · [Arabic project page](https://abdalmahmoud-adil.pages.dev/ar/projects/facial-emotion-recognition-cnn/) · [Portfolio](https://abdalmahmoud-adil.pages.dev/en/)
